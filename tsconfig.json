@@ -1,11 +1,16 @@
 {
   "compilerOptions": {
-    "target": "ES6",
-    "module": "commonjs",
+    "target": "ES2020",
+    "module": "CommonJS",
+    "lib": ["ES2020", "DOM", "esnext"],
     "types": ["node"],
-    "lib": ["esnext"],
-    "esModuleInterop": true,
     "strict": true,
-    "skipLibCheck": true
-  }
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "rootDir": "./"
+  },
+  "include": ["tests", "src", "scripts", ".github"]
 }

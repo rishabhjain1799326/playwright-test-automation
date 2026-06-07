@@ -4,6 +4,11 @@ import { calculateDays } from '../utils/datediff';
 import { getPreviousWeekToToday } from '../utils/dateutils';
 import { generateRandomUser } from '../utils/Userdata';
 import { getRandomItem } from '../utils/Userdata';
+import { APIClient } from '../utils/apiclient';
+// test('API Test - Get Users', async () => {
+//   const data = await APIClient.getUsers();
+//   expect(data.page).toBe(1);
+// });
 //import {getPreviousWeekToToday} from '../utils/dateutils';
 
 
